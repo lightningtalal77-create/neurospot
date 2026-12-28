@@ -131,7 +131,7 @@ function drawReveal() {
       <div class="big ${r.gained >= 100 ? "good" : r.gained ? "" : "bad"}">+${r.gained} points</div>
       <div class="${r.inside ? "good" : r.loc ? "" : "bad"}">${locText}</div>
       <div class="${r.typ ? "good" : "bad"}">${r.typ ? "Right type" : `Not quite. You said ${TYPES[S.guess].name.toLowerCase()}`}: this is a <b>${t.name.toLowerCase()}</b>.</div>
-      <div class="keyrow"><span><i style="background:var(--true)"></i>Radiologist's outline</span><span><i style="background:var(--you)"></i>Your mark</span></div>
+      <div class="keyrow"><span><i style="background:var(--true)"></i>Hand-traced outline</span><span><i style="background:var(--you)"></i>Your mark</span></div>
     </div>
     <div class="learn"><h3>${t.name}: ${t.where.toLowerCase()}</h3><p>${t.look}</p></div>
     <div class="choices"><button class="go" id="next">${last ? "See my results" : "Next scan"}</button></div>`;

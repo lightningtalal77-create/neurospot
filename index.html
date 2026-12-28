@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>NeuroSpot</title>
-<meta name="claude:search" content="NeuroSpot is a browser game where players look at real brain MRI scans, click where they think the tumor is, guess its type, then compare their answer with the radiologist's outline. A second game, Symptom Detective, asks players to click the brain region that matches a set of symptoms. It looks like a dark radiology reading room, with a scan viewer, a scoreboard and a drawn map of the brain's lobes. It is an educational neuroscience and medical imaging quiz.">
+<meta name="claude:search" content="NeuroSpot is a browser game where players look at real brain MRI scans, click where they think the tumor is, guess its type, then compare their answer with the hand-traced outline. A second game, Symptom Detective, asks players to click the brain region that matches a set of symptoms. It looks like a dark radiology reading room, with a scan viewer, a scoreboard and a drawn map of the brain's lobes. It is an educational neuroscience and medical imaging quiz.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;700;800&display=swap">
 <style>
@@ -94,7 +94,7 @@ footer{color:var(--dim);font-size:14px;border-top:1px solid var(--line)}
   <div class="side">
    <div>
     <h1 class="title">Can you spot the tumor?</h1>
-    <p>Every scan here is a real MRI of a patient's brain, and every one contains a tumor. Find it, name it, then see what the radiologist marked.</p>
+    <p>Every scan here is a real MRI of a patient's brain, and every one contains a tumor. Find it, name it, then see the hand-traced tumor outline.</p>
    </div>
    <div class="score">
     <div><b id="round">1/10</b><small>Round</small></div>
@@ -152,8 +152,8 @@ footer{color:var(--dim);font-size:14px;border-top:1px solid var(--line)}
   <h2>Why this game exists</h2>
   <p>Hospitals are starting to use AI to read brain scans, but most of these tools give an answer without showing how they reached it. NeuroSpot teaches people two things at once: how brain tumors look and where they grow, and what it means to check an AI's work instead of trusting it blindly.</p>
   <div class="roadmap">
-   <div><b>Now</b><span>Spot the tumor on real MRI scans, scored against radiologist outlines. Symptom Detective links brain regions to what they control.</span></div>
-   <div><b>Next</b><span>An AI heatmap layer: a neural network trained on the same scans, with a Grad-CAM heatmap showing which pixels drove its decision, laid over the player's mark and the radiologist's outline.</span></div>
+   <div><b>Now</b><span>Spot the tumor on real MRI scans, scored against hand-traced tumor outlines. Symptom Detective links brain regions to what they control.</span></div>
+   <div><b>Next</b><span>An AI heatmap layer: a neural network trained on the same scans, with a Grad-CAM heatmap showing which pixels drove its decision, laid over the player's mark and the hand-traced outline.</span></div>
    <div><b>Then</b><span>Human vs AI scoring, and Catch the AI rounds built from the model's real mistakes, so players learn that a confident AI can still be wrong.</span></div>
   </div>
  </div>
@@ -161,7 +161,7 @@ footer{color:var(--dim);font-size:14px;border-top:1px solid var(--line)}
 
 <footer class="band">
  <div class="wrap">
-  <p>Scans: Jun Cheng, <em>Brain tumor dataset</em>, figshare, 2017, <a href="https://doi.org/10.6084/m9.figshare.1512427">doi.org/10.6084/m9.figshare.1512427</a>. T1-weighted contrast-enhanced MRI with tumor borders drawn by experienced radiologists.</p>
+  <p>Scans: Jun Cheng, <em>Brain tumor dataset</em>, figshare, 2017, <a href="https://doi.org/10.6084/m9.figshare.1512427">doi.org/10.6084/m9.figshare.1512427</a>. T1-weighted contrast-enhanced MRI with tumor borders traced by hand.</p>
   <p>NeuroSpot is an educational game, not a medical tool. It cannot diagnose anyone.</p>
  </div>
 </footer>
